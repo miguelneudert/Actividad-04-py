@@ -1,0 +1,7 @@
+Nombre : miguel
+Apellidos : ruiz
+Edad : 21
+Telefono : 9611009706
+Estatura : 120
+Genero : Masculino
+
